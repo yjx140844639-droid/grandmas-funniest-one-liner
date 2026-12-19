@@ -1,3 +1,4 @@
+"""Grandma's funniest one-liner, written to entry.txt."""
 import os
 
 LINE = "Call when you can, sweetie — no emergency, I just beat your grandfather at cards and need a witness."
